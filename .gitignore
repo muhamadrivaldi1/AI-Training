@@ -1,0 +1,18 @@
+# Virtual Environment
+venv/
+
+# Dataset
+dataset/
+
+# YOLO Results
+runs/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# Windows
+Thumbs.db

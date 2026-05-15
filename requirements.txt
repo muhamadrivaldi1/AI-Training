@@ -1,0 +1,14 @@
+# `requirements.txt`
+
+```txt
+ultralytics
+opencv-python
+torch
+torchvision
+numpy
+pandas
+matplotlib
+pillow
+pyyaml
+scipy
+psutil

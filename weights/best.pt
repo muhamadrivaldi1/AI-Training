@@ -1,0 +1,46 @@
+# Fruit Classification Using YOLOv8
+
+Project ini merupakan implementasi Artificial Intelligence menggunakan YOLOv8 Classification dari Ultralytics untuk melakukan klasifikasi buah berdasarkan gambar.
+
+Model dilatih menggunakan dataset buah dan menghasilkan file model `.pt` yang digunakan untuk proses inference/testing.
+
+---
+
+# Fitur
+
+- Training model menggunakan YOLOv8 Classification
+- Inference gambar buah
+- Menampilkan popup window hasil prediksi
+- Menampilkan label nama buah dan confidence score
+- Menggunakan OpenCV untuk rendering image
+
+---
+
+# Struktur Folder
+
+```text
+fruit-detection/
+│
+├── dataset/
+│   └── fruits/
+│       ├── train/
+│       ├── valid/
+│       └── test/
+│
+├── inference_images/
+│
+├── runs/
+│
+├── weights/
+│   └── best.pt
+│
+├── train.py
+├── inference.py
+├── prepare_dataset.py
+├── requirements.txt
+└── README.md
+
+saya pakai Python 3.11
+
+cara menjalankannya : py -3.11 -m venv venv
+py -3.11 
